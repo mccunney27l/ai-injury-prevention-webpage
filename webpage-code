@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Motion Sensing: Predictive Health & Injury Prevention</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 4rem;
+            height: 4px;
+            background-color: #3b82f6; /* Blue-500 */
+            border-radius: 9999px;
+        }
+    </style>
+    <!-- Lucide Icons (for simple, clean icons) -->
+    <script type="module">
+        import { createIcons, Activity, Footprints, Microscope, ShieldCheck } from 'https://unpkg.com/lucide@latest';
+        createIcons({ icons: { Activity, Footprints, Microscope, ShieldCheck } });
+    </script>
+</head>
+<body class="antialiased text-gray-800">
+
+    <header class="bg-gray-900 text-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <h1 class="text-3xl font-extrabold tracking-tight">
+                AI Motion Sensing: Predictive Health
+            </h1>
+            <p class="text-indigo-300 mt-1 text-sm md:text-base">
+                Revolutionizing Movement Analysis and Proactive Care
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8 space-y-16">
+
+        <!-- SECTION 1: AI in Sports Injury Prediction and Prevention -->
+        <section class="bg-white p-6 md:p-10 rounded-xl shadow-2xl border border-gray-100">
+            <div class="flex items-center space-x-3 mb-8">
+                <i data-lucide="shield-check" class="w-8 h-8 text-blue-500"></i>
+                <h2 class="section-title text-3xl font-bold text-gray-900">
+                    AI Motion Models in Sports: Predicting and Preventing Injuries
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 items-start">
+                <div>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        Artificial Intelligence, combined with advanced wearable sensors, is transforming sports medicine by shifting the focus from reactive treatment to <span class="font-semibold text-blue-600">proactive injury prevention</span>. AI models analyze complex, multidimensional data to identify subtle movement patterns and stress indicators long before they manifest as an injury.
+                    </p>
+
+                    <h3 class="text-xl font-semibold mb-3 text-gray-700">How Predictive Modeling Works</h3>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex items-start">
+                            <i data-lucide="activity" class="w-5 h-5 text-green-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-gray-900">Biomechanical Analysis:</strong> Sensors (like Inertial Measurement Units or computer vision) track joint angles, acceleration, and force production. AI algorithms (such as CNNs and Random Forests) detect micro-deviations from optimal form that signal risk (e.g., abnormal running gait leading to knee stress).
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="footprints" class="w-5 h-5 text-yellow-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-gray-900">Training Load & Physiology:</strong> Models ingest data on workout volume, intensity, sleep quality, and heart rate variability. AI identifies cumulative fatigue or overtraining weeks in advance, allowing coaches to adjust schedules to prevent muscle strains and overuse injuries.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="microscope" class="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0"></i>
+                            <div>
+                                <strong class="text-gray-900">Personalized Risk Profiling:</strong> By cross-referencing real-time data with an athlete’s injury history and physiological profile, the AI creates an individualized risk score, triggering alerts for targeted interventions before a major event like an ACL tear or hamstring strain occurs.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-blue-50 p-6 rounded-lg border-l-4 border-blue-400 shadow-inner">
+                    <h4 class="text-lg font-bold text-blue-800 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13.5m-6 0V6m-6 0v13.5"></path></svg>
+                        Real-Time Feedback Loop
+                    </h4>
+                    <p class="text-gray-700">
+                        The ultimate goal is immediate intervention. AI systems monitor players during practice and games, providing real-time alerts to coaching and medical staff. This enables decisions like immediate technique correction, substituting a player at high risk of a fatigue-related injury, or modifying a rehabilitation protocol on the fly based on an athlete's movement quality. This data-driven approach significantly reduces human error and enhances athlete safety.
+                    </p>
+                    <p class="mt-4 text-sm text-blue-600 font-medium">
+                        *Prediction Example: AI models have shown effectiveness in predicting hamstring strains 7-14 days out, often leading to significant risk reduction.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Application in Health and Life Sciences -->
+        <section class="bg-white p-6 md:p-10 rounded-xl shadow-2xl border border-gray-100">
+            <div class="flex items-center space-x-3 mb-8">
+                <i data-lucide="microscope" class="w-8 h-8 text-indigo-500"></i>
+                <h2 class="section-title text-3xl font-bold text-gray-900" style="--tw-ring-color: #6366f1;">
+                    Beyond Sports: Health and Life Sciences Applications
+                </h2>
+            </div>
+
+            <p class="text-lg mb-8 leading-relaxed text-gray-700">
+                The same advanced motion-tracking and predictive AI models used in athletics are having a profound impact across healthcare, transforming diagnostics, treatment, and long-term patient monitoring.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Card 1: Gait Analysis & Rehab -->
+                <div class="p-6 bg-indigo-50 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="flex items-center text-indigo-700 mb-3">
+                        <i data-lucide="footprints" class="w-6 h-6 mr-3"></i>
+                        <h3 class="text-xl font-bold">Gait & Rehabilitation</h3>
+                    </div>
+                    <p class="text-gray-700 text-sm">
+                        AI provides objective <span class="font-semibold">gait analysis</span> to assess musculoskeletal health, track disease progression, and personalize physical therapy. Pose detection (markerless motion capture) guides patients through exercises at home, ensuring correct form and minimizing re-injury risk during recovery.
+                    </p>
+                </div>
+
+                <!-- Card 2: Fall Detection & Elderly Care -->
+                <div class="p-6 bg-indigo-50 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="flex items-center text-indigo-700 mb-3">
+                        <i data-lucide="activity" class="w-6 h-6 mr-3"></i>
+                        <h3 class="text-xl font-bold">Fall Prevention & Monitoring</h3>
+                    </div>
+                    <p class="text-gray-700 text-sm">
+                        Inertial sensors worn by elderly patients continuously monitor movement patterns. AI algorithms distinguish between normal activity and a fall event, enabling <span class="font-semibold">real-time alerts</span> to caregivers. Over time, AI detects subtle mobility changes that indicate an increased fall risk, allowing for preventative intervention.
+                    </p>
+                </div>
+
+                <!-- Card 3: Neurological & Rare Diseases -->
+                <div class="p-6 bg-indigo-50 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="flex items-center text-indigo-700 mb-3">
+                        <i data-lucide="microscope" class="w-6 h-6 mr-3"></i>
+                        <h3 class="text-xl font-bold">Neurology & Diagnostics</h3>
+                    </div>
+                    <p class="text-gray-700 text-sm">
+                        For neurological conditions (like Parkinson's disease or stroke recovery) and rare movement disorders (like Duchenne muscular dystrophy), AI identifies subtle <span class="font-semibold">"movement fingerprints"</span> that are invisible to the human eye. This improves diagnostic precision, tracks disease progression more accurately, and accelerates clinical trials.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-8 p-6 bg-gray-50 rounded-xl border border-gray-200">
+                <h4 class="text-lg font-bold text-gray-800 mb-2">The Future: Movement as a Vital Sign</h4>
+                <p class="text-gray-600">
+                    By providing objective, continuous, and highly detailed data on human movement, AI motion sensing systems are pushing the boundaries of precision medicine. The trend is moving towards treating a patient's movement patterns as a critical "vital sign," allowing clinicians to detect and address health deterioration or injury risk earlier than ever before.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white mt-12 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            &copy; 2025 AI Motion Sensing Analysis. Leveraging data for a healthier future.
+        </div>
+    </footer>
+
+</body>
+</html>
